@@ -98,6 +98,15 @@ h1 span:nth-child(2){color:var(--sea)}
 h1 span:nth-child(2){color:#7fd3f7}
 @media(max-width:900px){.hero::before{inset:0;background:linear-gradient(#0b1633b3,#0b163380),url(img/hero_sea.jpg) 82% 50%/cover}}
 @media(max-width:640px){.three li{border-color:#ffffff59}}
+/* 経歴の3枚 */
+.road{gap:14px}.road li{position:relative;overflow:hidden;border-radius:6px;color:#fff;background:#0b1633}
+.road img{aspect-ratio:4/5;object-fit:cover;margin:0;border-radius:0;transition:transform .6s}
+.road li:hover img{transform:scale(1.04)}
+.road div{position:absolute;inset:auto 0 0;padding:90px 22px 22px;line-height:1.7;background:linear-gradient(#0b163300,#0b1633e6 62%)}
+.road b{font-size:26px;line-height:1.4;margin-bottom:4px}
+@media(max-width:700px){.road img{aspect-ratio:5/4;object-position:50% 40%}}
+@media(prefers-reduced-motion:reduce){.road img{transition:none}.road li:hover img{transform:none}}
+.k{display:inline-block}
 </style>
 </head>
 <body>
@@ -165,7 +174,7 @@ h1 span:nth-child(2){color:#7fd3f7}
     <li><span class="n">1<small>位</small></span><p>2026年9月<br>15人中、アポイント33件</p></li>
     <li><span class="n">2<small>位</small></span><p>2026年11月<br>15人中、アポイント24件</p></li>
     <li><span class="n">145<small>件</small></span><p>法人アポイント獲得<br>2026年1月〜11月上旬</p></li>
-    <li><span class="n"><small>約</small>17<small>%</small></span><p>アポイント率（2026年9月）<br>3分以上の会話から<br>チーム平均は約13%</p></li>
+    <li><span class="n"><small>約</small>17<small>%</small></span><p><span class="k">アポイント率</span><wbr><span class="k">（2026年9月）</span><br>3分以上の会話から<br>チーム平均は約13%</p></li>
   </ul>
 </div></section>
 
@@ -196,9 +205,9 @@ h1 span:nth-child(2){color:#7fd3f7}
     </div>
   </div>
   <ul class="road">
-    <li><img src="img/photo_warehouse.jpg" width="1200" height="800" loading="lazy" alt="倉庫の棚が並ぶ通路"><b>物流の現場</b>千葉港で輸入業務と在庫管理</li>
-    <li><img src="img/photo_port.jpg" width="1200" height="800" loading="lazy" alt="夜明けのコンテナ港"><b>海外・貿易</b>シンガポール・デンマーク勤務、海運の法人営業</li>
-    <li><img src="img/photo_headset.jpg" width="1200" height="800" loading="lazy" alt="パソコンの横に置いたヘッドセット"><b>営業とAI</b>電話営業を続けながら、業務を自動化</li>
+    <li><img src="img/road_1.jpg" width="1000" height="1250" loading="lazy" alt="朝の光が差し込む倉庫"><div><b>物流の現場</b>千葉港で輸入業務と在庫管理</div></li>
+    <li><img src="img/road_2.jpg" width="1000" height="1250" loading="lazy" alt="夜明けの岸壁に停まる大きな貨物船"><div><b>海外・貿易</b>シンガポール・デンマーク勤務、<wbr><span class="k">海運の法人営業</span></div></li>
+    <li><img src="img/road_3.jpg" width="1000" height="1250" loading="lazy" alt="港の街を望む机の上のヘッドセットと光の線"><div><b>営業とAI</b>電話営業を続けながら、業務を自動化</div></li>
   </ul>
   <h3 class="ch">経歴</h3>
   <div class="hist"><img src="photo.jpg" width="720" height="960" alt="田辺宏明の顔写真"><ol class="car" id="car"></ol></div>
