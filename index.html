@@ -80,6 +80,17 @@ footer{font-size:13px;padding:22px 20px;text-align:center}
 @media(max-width:900px){nav a:not(.btn){display:none}nav{padding:3px}.hero .w{grid-template-columns:minmax(0,1fr);padding-top:150px}.hero::before{inset:62% 0 0 0}.pic{max-width:520px;width:100%;margin:auto}.note{right:-8px}.prob,.case{grid-template-columns:minmax(0,1fr)}.prob li:nth-child(n){margin-top:0}.can,.nums{grid-template-columns:repeat(2,minmax(0,1fr))}.nums{gap:36px 0}.nums li:nth-child(3){border:0}.split{grid-template-columns:minmax(0,1fr)}.car li{grid-template-columns:7em minmax(0,1fr)}.car span:last-child{grid-column:2}}
 @media(max-width:640px){.hero .w{padding-top:122px}.hist{grid-template-columns:minmax(0,1fr);gap:24px}.hist img{width:180px}.big{padding:6px 16px}.big dt{font-size:13px}nav{top:12px;right:12px;padding:3px}.brand{left:20px;top:14px;font-size:44px}.brand small{font-size:16px}.more,.can{grid-template-columns:minmax(0,1fr)}.three{flex-direction:column;align-items:stretch;gap:0}.three li{text-align:left;font-size:15px;padding:10px 0;border-top:1px solid var(--rule)}.three b{font-size:17px;margin:0}.three br,.three .x{display:none}.nums li{padding-inline:4px}.nums .n{font-size:50px}.nums p{font-size:13px}.pro dl div{grid-template-columns:minmax(0,1fr)}.note{position:static;margin-top:8px}.end dl{grid-template-columns:minmax(0,1fr);gap:0}.end dd{margin-bottom:12px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+/* 海の青 */
+:root{--sea:light-dark(#0a6fa8,#6cc8f2);--seabg:#0a6fa8;--soft:light-dark(#ebf5fb,#0f2140)}
+.tag::before{background:var(--sea)}.navy .tag::before{background:#7fd3f7}
+h1 span:nth-child(2){color:var(--sea)}
+.btn{background:var(--seabg);color:#fff}
+.navy{background:linear-gradient(var(--navy),var(--seabg))}
+.photo{background:linear-gradient(#14234be0,#0a6fa8d9),url(img/photo_headset.jpg) center/cover}
+.hero::before{background:linear-gradient(200deg,#0a6fa899,#14234bcc),url(img/photo_desk.jpg) center/cover}
+.big,.fig{background:linear-gradient(200deg,var(--seabg),var(--navy))}
+.flow .n{background:var(--seabg);color:#fff}
+.prob .ans,.car .n,em{color:var(--sea)}em{border-color:var(--sea)}
 </style>
 </head>
 <body>
